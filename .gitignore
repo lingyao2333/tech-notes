@@ -3,10 +3,10 @@
 索引/
 
 # 暂不发布的文章，只留在本地
-projects/四法运势引擎复盘.md
+projects/other/四法运势引擎复盘.md
 pitfalls/农历朔日计算差一天：公式、时区与边界.md
 
 # 草案类论文：先过滤不公开，本地保留，后续补充成稿后再归档
-papers/端侧自进化数据隔离草案.md
-papers/四中枢架构草案.md
-papers/分层本我草案.md
+papers/drafts/端侧自进化数据隔离草案.md
+papers/drafts/四中枢架构草案.md
+papers/drafts/分层本我草案.md
