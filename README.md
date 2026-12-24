@@ -71,14 +71,14 @@
 原因: 用户要求把所有论文都提上去，并明确草案类文章先做过滤 -->
 - [论文总览：全部论文稿、状态与阅读顺序](papers/论文总览.md)
 - [论文制作复盘：从文献检索到 arXiv 排版的踩坑记录](papers/论文制作复盘：从文献检索到arXiv排版的踩坑记录.md)
-- 端侧 LoRA 与记忆系列（归档论文稿）：
-  - [P1：LoRA 可插拔性实测](papers/P1-LoRA可插拔性实测.md)
-  - [P2：人格 LoRA 与记忆隔离](papers/P2-人格LoRA与记忆隔离.md)
-  - [P3：端侧人格载体比较](papers/P3-端侧人格载体比较.md)
-  - [P4：LoRA 评测陷阱](papers/P4-LoRA评测陷阱.md)
-- 完整成稿：
-  - [记忆效用分解：Selection, Not Rendering](papers/记忆效用分解.md)
-  - [端侧人格 LoRA 自进化可行性](papers/端侧人格LoRA自进化可行性.md)
+- 端侧 LoRA 与记忆系列（归档论文稿，中英双语）：
+  - P1 · LoRA 可插拔性实测：[中文](papers/P1-LoRA可插拔性实测-中文.md) ｜ [English](papers/P1-LoRA可插拔性实测-英文.md)
+  - P2 · 人格 LoRA 与记忆隔离：[中文](papers/P2-人格LoRA与记忆隔离-中文.md) ｜ [English](papers/P2-人格LoRA与记忆隔离-英文.md)
+  - P3 · 端侧人格载体比较：[中文](papers/P3-端侧人格载体比较-中文.md) ｜ [English](papers/P3-端侧人格载体比较-英文.md)
+  - P4 · LoRA 评测陷阱：[中文](papers/P4-LoRA评测陷阱-中文.md) ｜ [English](papers/P4-LoRA评测陷阱-英文.md)
+- 完整成稿（中英双语）：
+  - 记忆效用分解：Selection, Not Rendering：[中文](papers/记忆效用分解-中文.md) ｜ [English](papers/记忆效用分解-英文.md)
+  - 端侧人格 LoRA 自进化可行性：[中文](papers/端侧人格LoRA自进化可行性-中文.md) ｜ [English](papers/端侧人格LoRA自进化可行性-英文.md)
 - （提案/草案类稿件已按约定过滤、本地保留，待成稿后再归档）
 
 ## 约定
