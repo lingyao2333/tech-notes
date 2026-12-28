@@ -5,9 +5,9 @@
 # 暂不发布的文章，只留在本地
 projects/other/四法运势引擎复盘.md
 pitfalls/农历朔日计算差一天：公式、时区与边界.md
+ai/Harness与Loop的实际区别和方向.md
 
 # 草案类论文：先过滤不公开，本地保留，后续补充成稿后再归档
-papers/drafts/端侧自进化数据隔离草案.md
 papers/drafts/四中枢架构草案.md
 papers/drafts/分层本我草案.md
 papers/drafts/企业岗位员工人格绑定草案.md

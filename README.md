@@ -40,16 +40,19 @@
 原因: 用户要求把论文制作时的坑与复盘写入 papers/ 并登记 -->
 <!-- [MOD] 2026-12-24 | 修改人: lingyao2333 | 内容: 论文目录补充论文总览与其余论文稿入口（P1–P4、M1、M2），过滤掉提案/草案类稿件
 原因: 用户要求把所有论文都提上去，并明确草案类文章先做过滤 -->
+<!-- [MOD] 2026-12-28 | 修改人: AI-Agent | 内容: 论文目录补充 7 篇 Zenodo DOI 链接，新增 M3《割离人格》中英文文档入口
+原因: 用户要求将已发布论文绑定到对应文档 -->
 - [论文总览：全部论文稿、状态与阅读顺序](papers/论文总览.md)
 - [论文制作复盘：从文献检索到 arXiv 排版的踩坑记录](papers/论文制作复盘：从文献检索到arXiv排版的踩坑记录.md)
 - 端侧 LoRA 与记忆系列（归档论文稿，中英双语）：
-  - P1 · LoRA 可插拔性实测：[中文](papers/zh/P1-LoRA可插拔性实测-中文.md) ｜ [English](papers/en/P1-LoRA可插拔性实测-英文.md)
-  - P2 · 人格 LoRA 与记忆隔离：[中文](papers/zh/P2-人格LoRA与记忆隔离-中文.md) ｜ [English](papers/en/P2-人格LoRA与记忆隔离-英文.md)
-  - P3 · 端侧人格载体比较：[中文](papers/zh/P3-端侧人格载体比较-中文.md) ｜ [English](papers/en/P3-端侧人格载体比较-英文.md)
-  - P4 · LoRA 评测陷阱：[中文](papers/zh/P4-LoRA评测陷阱-中文.md) ｜ [English](papers/en/P4-LoRA评测陷阱-英文.md)
+  - P1 · LoRA 可插拔性实测：[中文](papers/zh/P1-LoRA可插拔性实测-中文.md) ｜ [English](papers/en/P1-LoRA可插拔性实测-英文.md) ｜ [DOI: 10.5281/zenodo.25704954](https://doi.org/10.5281/zenodo.25704954)
+  - P2 · 人格 LoRA 与记忆隔离：[中文](papers/zh/P2-人格LoRA与记忆隔离-中文.md) ｜ [English](papers/en/P2-人格LoRA与记忆隔离-英文.md) ｜ [DOI: 10.5281/zenodo.25705088](https://doi.org/10.5281/zenodo.25705088)
+  - P3 · 端侧人格载体比较：[中文](papers/zh/P3-端侧人格载体比较-中文.md) ｜ [English](papers/en/P3-端侧人格载体比较-英文.md) ｜ [DOI: 10.5281/zenodo.25705239](https://doi.org/10.5281/zenodo.25705239)
+  - P4 · LoRA 评测陷阱：[中文](papers/zh/P4-LoRA评测陷阱-中文.md) ｜ [English](papers/en/P4-LoRA评测陷阱-英文.md) ｜ [DOI: 10.5281/zenodo.25705353](https://doi.org/10.5281/zenodo.25705353)
 - 完整成稿（中英双语）：
-  - 记忆效用分解：Selection, Not Rendering：[中文](papers/zh/记忆效用分解-中文.md) ｜ [English](papers/en/记忆效用分解-英文.md)
-  - 端侧人格 LoRA 自进化可行性：[中文](papers/zh/端侧人格LoRA自进化可行性-中文.md) ｜ [English](papers/en/端侧人格LoRA自进化可行性-英文.md)
+  - 记忆效用分解：Selection, Not Rendering：[中文](papers/zh/记忆效用分解-中文.md) ｜ [English](papers/en/记忆效用分解-英文.md) ｜ [DOI: 10.5281/zenodo.25705459](https://doi.org/10.5281/zenodo.25705459)
+  - 端侧人格 LoRA 自进化可行性：[中文](papers/zh/端侧人格LoRA自进化可行性-中文.md) ｜ [English](papers/en/端侧人格LoRA自进化可行性-英文.md) ｜ [DOI: 10.5281/zenodo.25630250](https://doi.org/10.5281/zenodo.25630250)
+  - 割离人格：数据隔离式人格自进化：[中文](papers/zh/割离人格-中文.md) ｜ [English](papers/en/割离人格-英文.md) ｜ [DOI: 10.5281/zenodo.25704669](https://doi.org/10.5281/zenodo.25704669)
 - （提案/草案类稿件已按约定过滤、本地保留在 `papers/drafts/`，待成稿后再归档）
 
 ### 项目复盘
@@ -97,6 +100,9 @@
 <!-- [MOD] 2026-12-26 | 修改人: lingyao2333 | 内容: 后端与安全新增即时通讯系统复盘与踩坑，补充微服务多设备同步与切片专题，并深度重组目录/术语/故障矩阵/清单
 原因: 用户要求补写即时通讯系统的消息同步、限流、分片、消息一致性、多端同步一致性，以及微服务多设备消息同步与切片，并对文章做深度整理 -->
 - [即时通讯系统复盘与踩坑：消息同步、多端一致性、微服务、限流与分片切片](projects/backend/即时通讯系统复盘与踩坑.md)
+<!-- [MOD] 2026-12-26 | 修改人: lingyao2333 | 内容: 后端与安全新增 LiveKit 开源代码学习与踩坑复盘
+原因: 用户要求增加针对 LiveKit 开源代码的学习、复盘与踩坑记录 -->
+- [LiveKit 开源代码学习与踩坑复盘：SFU、分布式路由、媒体协商与 Agents](projects/backend/LiveKit学习与踩坑复盘.md)
 
 #### 其他
 - 《四法运势引擎复盘》：纯 Python 标准库实现八字 + 紫微 + 黄历 + 梅花四种推演的综合引擎，26 项自检，朔日对照 NASA 星历（写作中）

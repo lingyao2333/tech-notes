@@ -1,5 +1,8 @@
 # 权重与记忆真的彼此隔离吗？设备端人格 LoRA 与作用域受限的记忆存储对比
 
+> **公开版本**：Zenodo 预印本（2026-12-28 发布）｜ DOI: [10.5281/zenodo.25705088](https://doi.org/10.5281/zenodo.25705088) ｜ [Zenodo 记录](https://zenodo.org/records/25705088)
+
+
 > **状态**：完整草稿。每个数字都由 `scripts/fill_papers.py` 从原始设备日志计算得出，并且可由 `papers/loRA-memory-testbed/results/` 重新计算。
 > 图 1–2 位于 `papers/loRA-memory-testbed/figures/`。
 > **修订说明（2026-10-24）**：在一次规模消融实验和一次受控的分词器实验表明原结论——"人格适配器把上下文召回率降到 0.000"——**根本不是**行为层面的干扰之后，§3.2 已重写：训练器的 `parse_special` 默认值（`false`）教会了适配器*逐字拼写*模板标记，因此模型永不终止、也永不回答问题。

@@ -1,5 +1,8 @@
 # The Self-Improving Persona Adapter: A Feasibility Study of Complete LoRA Personality Lifecycles on Device and in the Cloud
 
+> **Published version**: Zenodo preprint (published 2026-12-25) | DOI: [10.5281/zenodo.25630250](https://doi.org/10.5281/zenodo.25630250) | [Zenodo record](https://zenodo.org/records/25630250)
+
+
 > **Abstract supplement (submission notes)**: single-submission version. All
 > measurements reported here were produced on our testbed (an x86_64 Android 14
 > emulator running llama.cpp v0.4.0 with four documented patches); the raw logs and

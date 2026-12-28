@@ -1,5 +1,8 @@
 # LoRA 到底有多可插拔？实测设备端个性化热切换的代价
 
+> **公开版本**：Zenodo 预印本（2026-12-28 发布）｜ DOI: [10.5281/zenodo.25704954](https://doi.org/10.5281/zenodo.25704954) ｜ [Zenodo 记录](https://zenodo.org/records/25704954)
+
+
 > **状态**：完整草稿。每个数字都由 `scripts/fill_papers.py` 从原始设备日志计算得出，并可从 `papers/loRA-memory-testbed/results/` 重算。
 > 图位于 `papers/loRA-memory-testbed/figures/`。
 > **配套论文**：`papers/p4-lora-evaluation-traps` 记录了本文 §4.5 与 §6.4 所依赖的测量协议，以及那个使行为实验臂的第一版无法解释的分词器缺陷。

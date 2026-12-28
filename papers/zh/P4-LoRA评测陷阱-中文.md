@@ -1,5 +1,8 @@
 # 如何在不自欺的前提下评测 LoRA 适配器：我们实测的四种失败模式
 
+> **公开版本**：Zenodo 预印本（2026-12-28 发布）｜ DOI: [10.5281/zenodo.25705353](https://doi.org/10.5281/zenodo.25705353) ｜ [Zenodo 记录](https://zenodo.org/records/25705353)
+
+
 > **状态**：完整草稿。每个数字均由 `scripts/fill_papers.py` 从原始设备日志计算得出，并可从 `papers/loRA-memory-testbed/results/` 重新计算。
 > 图 1 位于 `papers/loRA-memory-testbed/figures/fig_corpus_control.png`。
 >

@@ -1,5 +1,8 @@
 # How to Evaluate a LoRA Adapter Without Fooling Yourself: Four Failure Modes We Measured
 
+> **Published version**: Zenodo preprint (published 2026-12-28) | DOI: [10.5281/zenodo.25705353](https://doi.org/10.5281/zenodo.25705353) | [Zenodo record](https://zenodo.org/records/25705353)
+
+
 > **Status**: complete draft. Every number is computed from the raw device log by
 > `scripts/fill_papers.py` and is recomputable from `papers/loRA-memory-testbed/results/`.
 > Figure 1 is in `papers/loRA-memory-testbed/figures/fig_corpus_control.png`.
