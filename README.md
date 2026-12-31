@@ -53,6 +53,7 @@
   - 记忆效用分解：Selection, Not Rendering：[中文](papers/zh/记忆效用分解-中文.md) ｜ [English](papers/en/记忆效用分解-英文.md) ｜ [DOI: 10.5281/zenodo.25705459](https://doi.org/10.5281/zenodo.25705459)
   - 端侧人格 LoRA 自进化可行性：[中文](papers/zh/端侧人格LoRA自进化可行性-中文.md) ｜ [English](papers/en/端侧人格LoRA自进化可行性-英文.md) ｜ [DOI: 10.5281/zenodo.25630250](https://doi.org/10.5281/zenodo.25630250)
   - 割离人格：数据隔离式人格自进化：[中文](papers/zh/割离人格-中文.md) ｜ [English](papers/en/割离人格-英文.md) ｜ [DOI: 10.5281/zenodo.25704669](https://doi.org/10.5281/zenodo.25704669)
+  - 五中枢架构：面向具身智能与长期自主智能体的记忆、智力、推理、逻辑、情感划分与可测契约：[中文](papers/zh/五中枢架构-中文.md) ｜ [English](papers/en/五中枢架构-英文.md) ｜ [DOI: 10.5281/zenodo.25833341](https://doi.org/10.5281/zenodo.25833341)
 - （提案/草案类稿件已按约定过滤、本地保留在 `papers/drafts/`，待成稿后再归档）
 
 ### 项目复盘

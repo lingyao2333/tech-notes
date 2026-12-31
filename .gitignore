@@ -9,5 +9,12 @@ ai/Harness与Loop的实际区别和方向.md
 
 # 草案类论文：先过滤不公开，本地保留，后续补充成稿后再归档
 papers/drafts/四中枢架构草案.md
-papers/drafts/分层本我草案.md
+# 分层本我历史草稿目录：整体不提交
+papers/drafts/分层本我/
+papers/drafts/分层本我-中文.md
 papers/drafts/企业岗位员工人格绑定草案.md
+# 分层本我与五中枢架构的本地草稿/过程稿：不提交，公开成稿在 papers/zh、papers/en
+papers/drafts/layered-id-en.md
+papers/drafts/五中枢架构草案.md
+papers/drafts/五中枢架构-v1.0-candidate.md
+papers/drafts/五中枢架构-人工标注与评估-PENDING.md
